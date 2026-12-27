@@ -1,0 +1,1 @@
+{"bin":{"country-explorer":"index.js"},"description":"Look up countries, capitals, currencies and languages from the World Bank API — zero dependencies, with an offline sample mode.","engines":{"node":">=18"},"license":"MIT","main":"index.js","name":"country-explorer-cli","scripts":{"start":"node index.js --help","test":"node --test"},"version":"1.0.0"}
